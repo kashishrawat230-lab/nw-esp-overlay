@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>nw-esp-overlay</AssemblyName>
+    <RootNamespace>NwEspOverlay</RootNamespace>
+    <ApplicationIcon>Assets\nw.ico</ApplicationIcon>
+    <Version>2.4.1</Version>
+    <Authors>nw-esp-overlay contributors</Authors>
+    <Description>New World ESP overlay, aimbot, wallhack and radar for the 2026 season.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Vortice.Direct3D11" Version="3.6.0" />
+    <PackageReference Include="Vortice.DXGI" Version="3.6.0" />
+    <PackageReference Include="ImGui.NET" Version="1.90.0" />
+    <PackageReference Include="MessagePack" Version="2.5.187" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\config\nw-esp.default.json" Link="config\nw-esp.default.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

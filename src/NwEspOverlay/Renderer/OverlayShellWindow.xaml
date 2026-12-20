@@ -1,0 +1,45 @@
+<Window x:Class="NwEspOverlay.Renderer.OverlayShellWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="nw-esp-overlay"
+        Width="420" Height="560"
+        WindowStyle="ToolWindow"
+        ResizeMode="CanResize"
+        Background="#0E1116">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="nw-esp-overlay · 2026 season" Foreground="#E6E6E6" FontSize="14" FontWeight="SemiBold"/>
+
+        <TabControl Grid.Row="1" Margin="0,10,0,10" Background="#141A22">
+            <TabItem Header="ESP">
+                <StackPanel Margin="8">
+                    <CheckBox x:Name="EspEnabledBox" Content="Enable ESP boxes" IsChecked="True"/>
+                    <CheckBox x:Name="TeamFilterBox" Content="Hide teammates" IsChecked="True"/>
+                    <CheckBox x:Name="HealthBarBox" Content="Draw health bars" IsChecked="True"/>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Aimbot">
+                <StackPanel Margin="8">
+                    <CheckBox x:Name="AimbotEnabledBox" Content="Enable aimbot"/>
+                    <CheckBox x:Name="AimbotVisibleBox" Content="Visible-only targeting" IsChecked="True"/>
+                    <TextBlock Text="Smoothing" Foreground="#A9B4C2"/>
+                    <Slider x:Name="AimbotSmoothingSlider" Minimum="1" Maximum="20" Value="6"/>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Radar">
+                <StackPanel Margin="8">
+                    <CheckBox x:Name="RadarEnabledBox" Content="Enable radar" IsChecked="True"/>
+                    <TextBlock Text="Range (m)" Foreground="#A9B4C2"/>
+                    <Slider x:Name="RadarRangeSlider" Minimum="50" Maximum="400" Value="150"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+
+        <TextBlock Grid.Row="2" x:Name="StatusText" Text="detached" Foreground="#7A8696" FontSize="11"/>
+    </Grid>
+</Window>

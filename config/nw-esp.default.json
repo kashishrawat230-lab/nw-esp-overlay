@@ -1,0 +1,17 @@
+{
+  "GameProcessName": "NewWorld",
+  "IpcPipeName": "nw-esp-overlay-ipc",
+  "EntityMapPath": "maps/nw-2026-entitymap.json",
+  "ScreenWidth": 2560,
+  "ScreenHeight": 1440,
+  "TickIntervalMs": 16,
+  "LocalTeam": 0,
+  "TeamFilter": true,
+  "MaxEspDistance": 250.0,
+  "FovRadians": 1.2217,
+  "AimbotEnabled": false,
+  "AimbotVisibleOnly": true,
+  "AimbotFovPixels": 180.0,
+  "AimbotSmoothing": 6.0,
+  "RadarMaxDistance": 150.0
+}
